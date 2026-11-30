@@ -14,10 +14,11 @@ class Solution {
             }
         }
 
-        int[] arr = new int[list.size()];
-        for(int i = 0; i < list.size(); i++) {
-            arr[i] = list.get(i);
-        }
-        return arr;
+        // int[] arr = new int[list.size()];
+        // for(int i = 0; i < list.size(); i++) {
+        //     arr[i] = list.get(i);
+        // }
+        // return arr;
+        return list.stream().mapToInt(Integer::intValue).toArray();
     }
 }
