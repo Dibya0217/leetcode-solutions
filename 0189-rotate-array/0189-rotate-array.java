@@ -1,12 +1,13 @@
 class Solution {
     public void rotate(int[] nums, int k) {
-        k = k % nums.length;
-        swap(nums, 0, nums.length - k - 1);
-        swap(nums, nums.length - k, nums.length - 1);
-        swap(nums, 0, nums.length - 1);
+        int n = nums.length;
+        k = k % n;
+        if (k == 0) return;
+        swap(0, n-k-1, nums);
+        swap(n-k, n-1, nums);
+        swap(0, n-1, nums);
     }
-
-    public void swap(int[] nums, int i , int j) {
+    public void swap(int i, int j, int[] nums) {
         while(i < j) {
             int temp = nums[i];
             nums[i++] = nums[j];
