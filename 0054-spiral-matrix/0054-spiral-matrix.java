@@ -1,23 +1,31 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        int i = 0, j = -1;
-        int m = matrix.length, n = matrix[0].length;
-        int dir = 1;
+        int rowSize = matrix.length;
+        int columnSize = matrix[0].length;
+        int left = 0, right = columnSize - 1;
+        int top = 0, bottom = rowSize - 1;
         List<Integer> list = new ArrayList<>();
-
-        while(m > 0 && n > 0) {
-            for(int k = 0; k < n; k++) {
-                j += dir;
-                list.add(matrix[i][j]);
+        while (left <= right && top <= bottom) {
+            for (int i = left; i <= right; i++) {
+                list.add(matrix[top][i]);
             }
-            m -= 1;
-            for(int k = 0; k < m; k++) {
-                i += dir;
-                list.add(matrix[i][j]);
+            top++;
+            for (int j = top; j <= bottom; j++) {
+                list.add(matrix[j][right]);
             }
-            n -= 1;
-
-            dir *= -1;
+            right--;
+            if (top <= bottom) {
+                for (int k = right; k >= left; k--) {
+                    list.add(matrix[bottom][k]);
+                }
+                bottom--;
+            }
+            if (left <= right) {
+                for (int l = bottom; l >= top; l--) {
+                    list.add(matrix[l][left]);
+                }
+                left++;
+            }
         }
         return list;
     }
