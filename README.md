@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Dibya0217/leetcode-solutions/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/Dibya0217/leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Dibya0217/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Dibya0217/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Dibya0217/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Dibya0217/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0191-number-of-1-bits](https://github.com/Dibya0217/leetcode-solutions/tree/master/0191-number-of-1-bits) |
 ## Simulation
 |  |
 | ------- |
