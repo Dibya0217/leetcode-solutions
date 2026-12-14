@@ -1,17 +1,9 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        Map<Integer, Integer> map = new HashMap<>();
-        for(int num : nums) {
-            if(map.containsKey(num)) {
-                map.put(num, map.get(num)+1);
-            } else {
-                map.put(num, 1);
-            }
+        int ans = 0;
+        for(int i = 0; i < nums.length; i++) {
+            ans = ans ^ nums[i];
         }
-
-        for(int num : map.keySet()) {
-            if(map.get(num) == 1) return num;
-        }
-        return 0;
+        return ans;
     }
 }
