@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Dibya0217/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Dibya0217/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Dibya0217/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/Dibya0217/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Dibya0217/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Dibya0217/leetcode-solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Dibya0217/leetcode-solutions/tree/master/0048-rotate-image) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Dibya0217/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/Dibya0217/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Dibya0217/leetcode-solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Dibya0217/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Dibya0217/leetcode-solutions/tree/master/0090-subsets-ii) |
